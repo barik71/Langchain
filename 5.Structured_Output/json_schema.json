@@ -1,0 +1,10 @@
+{
+    "title":"Student",
+    "description": "Student is a person who is studying at a school or other educational institution.",
+    "type": "object",
+    "properties": {
+        "name": "barik",
+        "age": 20
+    },
+    "required": ["name"]
+}

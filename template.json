@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "Please summarize the research paper titled \"{paper_input}\" with the following specifications:\n    Expalnation style: {style_input}\n    Explanation length: {length_input}\n    1.Mathematical details:\n      -enclude relevant mathematical equatiions if present in the paper\n    2. Technical details:\n      -include relevant technical details if present in the paper\n    if certain details are not present in the paper, do not include them in the summary.Response with : \"Insufficient information available \" instead of guessing.\n    Ensure the summary is concise and focused on the key points of the paper. also clear accurate and relevant to the paper.\n    ",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
